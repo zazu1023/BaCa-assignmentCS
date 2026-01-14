@@ -13,7 +13,7 @@ Object-oriented C++ assignment implementing a tree-based garden simulation.
 - Operations like planting, cutting, cloning, harvesting and fading
 - Computing totals: number of trees, branches, fruits and total weight
 - Pointer-based navigation (`getGardenPointer`, `getTreePointer`, `getBranchPointer`, `getFruitPointer`)
-- 
+
 **Restrictions:**
 - No STL containers
 - No global variables
@@ -21,7 +21,7 @@ Object-oriented C++ assignment implementing a tree-based garden simulation.
 - No custom external classes
 - All fields must be `private`, all methods `public`
 - Proper manual memory management using `new` / `delete`
-- 
+
 **Implementation idea:**  
 The project models a **hierarchical tree structure (Garden → Tree → Branch → Fruit)** with explicit ownership and lifetime management of objects, focusing on correct OOP design and memory safety.
 
